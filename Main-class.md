@@ -80,7 +80,7 @@ async def main():
 asyncio.run(main())
 ```
 
-### set_left_user():
+### full_set_account():
 ``` python
 
 from genshinpyrail import genshinpyrail
